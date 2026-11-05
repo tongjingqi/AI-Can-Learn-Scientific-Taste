@@ -11,6 +11,8 @@
 
 English | [中文](README_zh.md)
 
+<p><sub>First affiliation: Shanghai Innovation Institute.</sub></p>
+
 </div>
 
 <div align="center">
